@@ -4,27 +4,20 @@ import Footer from "./shared/Footer";
 import Navbar from "./shared/Navbar";
 
 export const metadata = {
-  title: "Al Furkan Girls Madrasa",
+  title: "আল-ফুরকান ইসলামিয়া মাদ্রাসা | শৈশবেই ঈমান, আখলাকেই পরিচয়",
   description:
-    "Empowering the next generation of righteous and educated women through faith and learning.",
+    "প্লে শ্রেণি হতে ৫ম শ্রেণি পর্যন্ত দ্বীনি তরবিয়ত ও আধুনিক শিক্ষার সমন্বয়ে গঠিত আদর্শ শিক্ষাপ্রতিষ্ঠান। প্রফেসরপাড়া, লতিফপুর, মির্জাপুর, টাঙ্গাইল।",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="scroll-smooth">
-      <body className="flex flex-col min-h-screen bg-gradient-to-b from-emerald-50 via-white to-teal-500 text-gray-900 font-sans antialiased">
-        {/* Navbar - floating */}
-        <header className="fixed inset-x-0 top-2 z-50 pointer-events-auto px-4 sm:px-6 lg:px-12">
-          <Navbar />
-        </header>
+    <html lang="bn" className="scroll-smooth">
+      <body className="flex min-h-screen flex-col bg-gradient-to-b from-emerald-50/50 via-white to-emerald-50/40 font-sans text-gray-900 antialiased">
+        <Navbar />
 
-        {/* Main Content */}
         <main className="flex-grow">{children}</main>
 
-        {/* Footer */}
-        <footer className="mt-auto">
-          <Footer />
-        </footer>
+        <Footer />
       </body>
     </html>
   );

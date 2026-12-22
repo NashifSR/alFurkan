@@ -1,65 +1,96 @@
 import React from "react";
+import { GraduationCap } from "lucide-react";
 
 const MeetOurMudaris = () => {
   const teachers = [
     {
       name: "মাওলানা সাইফুল্লাহ হাসান",
-      role: "কোরআন ও তাজবীদ শিক্ষক",
+      role: "কুরআন ও তাজবিদ শিক্ষক",
       photo: "/teachers/saifullah.jpg",
-      bio: "কোরআন তেলাওয়াত ও তাজবীদে বিশেষজ্ঞ। আল্লাহর কিতাবের প্রতি আন্তরিকতা ও ভালোবাসার সাথে শিক্ষা দেন।",
+      bio: "সহীহ কুরআন তিলাওয়াত, নূরানী কায়দা ও তাজবিদে অভিজ্ঞ। স্নেহ ও আন্তরিকতার সাথে শিশুদের দ্বীনের বুনিয়াদি শিক্ষা প্রদান করেন।",
     },
     {
       name: "মাওলানা নূরুল আলম",
-      role: "হাদিস ও ফিকহ প্রশিক্ষক",
+      role: "ইসলামিয়াত ও আখলাক প্রশিক্ষক",
       photo: "/teachers/nurul.jpg",
-      bio: "ব্যবহারিক উদাহরণের মাধ্যমে শিক্ষার্থীদের হাদিস এবং ইসলামী আইনশাস্ত্র সম্পর্কে ধারণা গভীর করার জন্য নিবেদিতপ্রাণ",
+      bio: "সহজ ও ব্যবহারিক উদাহরণের মাধ্যমে শিক্ষার্থীদের মাসনুন দোয়া, সুন্নাত এবং উত্তম চরিত্র গঠনে নিবেদিতপ্রাণ।",
     },
     {
       name: "ওস্তাদ কামরুল হাসান",
-      role: "আরবি ভাষা ও সাহিত্য শিক্ষক",
+      role: "আরবি ভাষা ও প্রাথমিক শিক্ষা শিক্ষক",
       photo: "/teachers/kamrul.jpg",
-      bio: "শিক্ষার্থীদের আরবি আয়ত্ত করতে এবং ইসলামী গ্রন্থের সৌন্দর্য উপলব্ধি করতে সাহায্য করার জন্য নিবেদিত প্রাণ।",
+      bio: "শিশুদের সহজ উপায়ে আরবি বর্ণমালা ও ভাষা শেখাতে এবং পড়াশোনায় আগ্রহী করে তুলতে যত্নশীল ও অভিজ্ঞ।",
     },
     {
       name: "ওস্তাদ ফরিদ উদ্দিন",
-      role: "কম্পিউটার ও আধুনিক বিদ্যা প্রশিক্ষক",
+      role: "সাধারণ শিক্ষা ও ডিজিটাল প্রশিক্ষক",
       photo: "/teachers/farid.jpg",
-      bio: "কম্পিউটার সাক্ষরতা এবং ডিজিটাল দক্ষতার মাধ্যমে আধুনিক শিক্ষার সাথে ঐতিহ্যবাহী ইসলামী শিক্ষার সেতুবন্ধন।",
+      bio: "বাংলা, ইংরেজি ও গণিতের পাশাপাশি মাল্টিমিডিয়া ও ডিজিটাল মাধ্যমে আনন্দঘন পরিবেশে আধুনিক পাঠদান নিশ্চিত করেন।",
     },
   ];
 
   return (
-    <section className="py-20 px-6 sm:px-12 text-center bg-gradient-to-b from-transparent via-white to-emerald-50 rounded-b-2xl shadow" id="ustads">
-      <h2 className="text-3xl sm:text-4xl font-bold text-emerald-800 mb-6">
-        আমাদের শিক্ষকদের সাথে দেখা করুন
-      </h2>
-      <p className="max-w-2xl mx-auto text-gray-600 mb-12 text-base sm:text-lg">
-        আমাদের যোগ্য এবং উচ্চশিক্ষিত শিক্ষকরা আপনার মেয়েদের জন্য সর্বোত্তম
-        ইসলামিক এবং একাডেমিক শিক্ষা প্রদানের জন্য প্রতিশ্রুতিবদ্ধ।
-      </p>
+    <section
+      id="ustads"
+      className="relative py-20 px-4 sm:px-6 md:px-12 overflow-hidden bg-gradient-to-b from-emerald-50/30 via-white to-emerald-50/50"
+    >
+      {/* Subtle Islamic geometric pattern overlay */}
+      <div
+        className="absolute inset-0 bg-[url('/patterns/islamic-pattern.svg')] bg-repeat opacity-[0.02] pointer-events-none"
+        style={{ backgroundSize: "200px 200px" }}
+      />
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-        {teachers.map((teacher, index) => (
-          <div
-            key={index}
-            className="bg-white rounded-2xl shadow-md hover:shadow-lg transition-all overflow-hidden"
-          >
-            <img
-              src={teacher.photo}
-              alt={teacher.name}
-              className="w-full h-56 object-cover"
-            />
-            <div className="p-6">
-              <h3 className="text-xl font-semibold text-emerald-800 mb-1">
-                {teacher.name}
-              </h3>
-              <p className="text-sm text-gray-500 mb-2">{teacher.role}</p>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                {teacher.bio}
-              </p>
+      <div className="max-w-6xl mx-auto relative z-10 text-center">
+        {/* Section Header */}
+        <div className="max-w-2xl mx-auto mb-14 space-y-3">
+          <span className="inline-flex items-center gap-1.5 text-amber-600 text-xs sm:text-sm font-bold tracking-wider uppercase bg-amber-100 border border-amber-200 px-3.5 py-1.5 rounded-full">
+            <GraduationCap className="w-4 h-4" />
+            দক্ষ ও অভিজ্ঞ শিক্ষক মণ্ডলী
+          </span>
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-emerald-900 leading-tight">
+            আমাদের শিক্ষকদের সাথে পরিচিত হোন
+          </h2>
+          <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
+            আমাদের যোগ্য, স্নেহশীল ও উচ্চশিক্ষিত শিক্ষকগণ আপনার সন্তানদের জন্য দ্বীনি ও আধুনিক শিক্ষার সর্বোত্তম পরিবেশ নিশ্চিত করতে প্রতিশ্রুতিবদ্ধ।
+          </p>
+        </div>
+
+        {/* Teachers Grid */}
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+          {teachers.map((teacher, index) => (
+            <div
+              key={index}
+              className="group bg-white rounded-3xl border border-emerald-100 shadow-sm hover:shadow-xl hover:border-amber-500/40 transition-all duration-300 overflow-hidden flex flex-col"
+            >
+              {/* Image Container */}
+              <div className="relative h-60 w-full overflow-hidden bg-emerald-950">
+                <img
+                  src={teacher.photo}
+                  alt={teacher.name}
+                  className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                />
+                {/* Subtle bottom gradient overlay */}
+                <div className="absolute inset-0 bg-gradient-to-t from-emerald-950/70 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition-opacity" />
+              </div>
+
+              {/* Gold Accent Line */}
+              <div className="h-1 w-full bg-gradient-to-r from-amber-300 via-amber-500 to-amber-300" />
+
+              {/* Info Content */}
+              <div className="p-6 flex flex-col flex-grow text-center">
+                <h3 className="text-lg font-bold text-emerald-950 mb-1 group-hover:text-emerald-800 transition-colors">
+                  {teacher.name}
+                </h3>
+                <p className="text-xs font-semibold text-amber-600 bg-amber-50 border border-amber-200/60 px-3 py-1 rounded-full inline-block mx-auto mb-3">
+                  {teacher.role}
+                </p>
+                <p className="text-gray-600 text-sm leading-relaxed mt-auto">
+                  {teacher.bio}
+                </p>
+              </div>
             </div>
-          </div>
-        ))}
+          ))}
+        </div>
       </div>
     </section>
   );
